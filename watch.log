@@ -10,3 +10,5 @@
 2026-12-24 17:37:28 watch start pid 29952
 2026-12-24 17:37:34 already running as pid 29952, exit
 2026-12-24 17:37:49 ADD   Second Test.mp3 (4279000 bytes) -> 00 - Second Test.mp3
+2026-12-24 17:39:15 LIVE  yes
+2026-12-24 17:39:50 DROP  00 - Second Test.mp3 (gone from the folder)
