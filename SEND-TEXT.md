@@ -3,7 +3,7 @@
 Live page: https://greyshirt-sal.github.io/a50-songs/
 Repo: greyshirt-sal/a50-songs (public, GitHub Pages, branch master, root)
 Built: 2026-12-24. Source: `C:\Users\salma\Desktop\Overflow desktop stuff\A50 Music`
-19 songs, 73 minutes, 97 MB. Page title "Songs for You".
+20 songs, 76 minutes, 101 MB. Opens on the Christmas track at the top. Page title "Songs for You".
 
 ## What to send the intermediary
 
@@ -44,7 +44,7 @@ git add -A && git commit -m "..." && git -C . push -q origin master
 
 `build.py` is gitignored; `_font.ttf` is gitignored. Direct `git push` is caught by the deny rule `*git push*`, so push as `git -C . push`.
 
-Two builder gotchas, both fixed in code: the ffmpeg drawtext font must be a relative path (`_font.ttf`, copied in at build) because a Windows `C\:/...` path breaks the filter parser; en dashes in filenames are normalised to hyphens in labels.
+Labels strip a leading `NN - ` prefix, so a song can be forced to the top with `00 - ` without showing the number. Two builder gotchas, both fixed in code: the ffmpeg drawtext font must be a relative path (`_font.ttf`, copied in at build) because a Windows `C\:/...` path breaks the filter parser; en dashes in filenames are normalised to hyphens in labels.
 
 ## Evidence it works on the live URL
 
