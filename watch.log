@@ -1,3 +1,5 @@
 2026-12-24 17:33:01 watch start pid 13176
 2026-12-24 17:33:01 baseline 20 files recorded
 2026-12-24 17:33:17 ADD   Watcher Test Song.mp3 (5346640 bytes) -> 00 - Watcher Test Song.mp3
+2026-12-24 17:34:12 LIVE  yes
+2026-12-24 17:34:57 DROP  00 - Watcher Test Song.mp3 (gone from the folder)
