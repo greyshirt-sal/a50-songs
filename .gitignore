@@ -1,2 +1,6 @@
 build.py
 _font.ttf
+watch.log
+.watching.json
+.watch.lock
+__pycache__/
