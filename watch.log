@@ -3,3 +3,10 @@
 2026-12-24 17:33:17 ADD   Watcher Test Song.mp3 (5346640 bytes) -> 00 - Watcher Test Song.mp3
 2026-12-24 17:34:12 LIVE  yes
 2026-12-24 17:34:57 DROP  00 - Watcher Test Song.mp3 (gone from the folder)
+2026-12-24 17:36:23 watch start pid 8484
+2026-12-24 17:36:46 stale lock, taking over
+2026-12-24 17:36:46 watch start pid 30260
+2026-12-24 17:37:28 stale lock, taking over
+2026-12-24 17:37:28 watch start pid 29952
+2026-12-24 17:37:34 already running as pid 29952, exit
+2026-12-24 17:37:49 ADD   Second Test.mp3 (4279000 bytes) -> 00 - Second Test.mp3

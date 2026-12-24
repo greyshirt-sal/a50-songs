@@ -33,6 +33,16 @@ def log(msg):
     print(line, flush=True)
 
 
+def alive(pid):
+    """True if the pid is still running. os.kill(pid, 0) terminates on Windows."""
+    try:
+        out = subprocess.run(["tasklist", "/FI", "PID eq %d" % pid, "/NH"],
+                             capture_output=True, text=True, timeout=30).stdout
+        return str(pid) in out
+    except Exception:
+        return False
+
+
 def mp3s(folder):
     try:
         return sorted(f for f in os.listdir(folder) if f.lower().endswith(".mp3"))
@@ -166,11 +176,12 @@ def main():
     if os.path.exists(LOCK):
         try:
             pid = int(open(LOCK).read().strip())
-            os.kill(pid, 0)
-            log("already running as pid %d, exit" % pid)
-            return
-        except Exception:
+            if alive(pid):
+                log("already running as pid %d, exit" % pid)
+                return
             log("stale lock, taking over")
+        except Exception:
+            log("bad lock, taking over")
     open(LOCK, "w").write(str(os.getpid()))
     log("watch start pid %d" % os.getpid())
 
